@@ -1,6 +1,6 @@
-# Getting Started Coding
+# Mod Structure
 
-Mods in Chaotic Workshop are organised into Content Packs. Each mod must have a class which inherits from `ChaoticModPack` class. 
+Mods in Chaotic Workshop are organised into Mod Packs classes. Each mod must have a class which inherits from `ChaoticModPack` class. In the sample, the Mod Pack class is the [TemplateModPack](https://github.com/VirtexEdgeDesign/chaoticworkshop-modkit/blob/master/ChaoticWorkshopModKit/TestBedModPack.cs) class.
 
 ```csharp
 public class TemplateModPack : ChaoticModPack
@@ -11,7 +11,7 @@ public class TemplateModPack : ChaoticModPack
 # Content
 
 ## Load Content Packs Sprite Sheet
-By default, each sandbox item uses it's Content Pack's sprite sheet to draw from. In the Content Pack class, you need to override the method `LoadSpriteSheet()` to load the appropriate texture.
+By default, each sandbox item uses it's Mod Pack's sprite sheet to draw from. In the Mod Pack class, you need to override the method `LoadSpriteSheet()` to load the appropriate texture.
 
 ```csharp
 /// <summary>
@@ -25,7 +25,7 @@ protected override Texture2D LoadSpriteSheet()
 ```
 
 ## Loading Other Content
-For loading other content which is used by your content pack, you can override the following functions to load the appropriate content:
+For loading other content which is used by your mod, you can override the following functions to load the appropriate content:
 ```csharp
 protected override void LoadSoundEffects()
 {
@@ -72,6 +72,6 @@ protected override void OnRegisterSandboxItems()
 }
 ```
 
-Press 'Start' in Visual Studio, which will start-up Chaotic Workshop with your mod, and you'll see something similar to this in the Sandbox's Toolbox:
+Press 'Start' in Visual Studio will start-up Chaotic Workshop with your mod. You should see something similar to this in the Sandbox's Toolbox:
 
 ![](https://i.imgur.com/Dg3MreS.png)
