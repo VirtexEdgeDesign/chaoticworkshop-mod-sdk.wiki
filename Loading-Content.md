@@ -1,4 +1,4 @@
-# Mod Structure
+# Loading Content In Your Mod
 
 Mods in Chaotic Workshop are organised into Mod Packs classes. Each mod must have a class which inherits from `ChaoticModPack` class. In the sample, the Mod Pack class is the [TemplateModPack](https://github.com/VirtexEdgeDesign/chaoticworkshop-modkit/blob/master/ChaoticWorkshopModKit/TestBedModPack.cs) class.
 
@@ -50,28 +50,5 @@ protected override void LoadTextures()
 }
 ```
 
-# Register Items
-To register items with Chaotic Workshop, override the `OnRegisterSandboxItems()` method. A sample is shown below:
+Now that we have our content loaded, we can now create some sandbox entities to use the content!
 
-```csharp
-/// <summary>
-/// Register your Items here.
-/// </summary>
-protected override void OnRegisterSandboxItems()
-{
-    base.OnRegisterSandboxItems();
-
-    // Register a New Category
-    RegisterNewCategory("Template Mod!", TemplateEntityCategories.TestBed_CirclularItems, Rectangle.Empty, Color.MonoGameOrange);
-
-    // Register new items here
-    RegisterNewItem(typeof(TemplateItem_CircleGrey), "Grey Ball", TemplateEntityCategories.TestBed_CirclularItems, new Rectangle(0, 0, 68, 68));
-    RegisterNewItem(typeof(TemplateItem_CircleGreen), "Green Ball", TemplateEntityCategories.TestBed_CirclularItems, new Rectangle(68, 0, 68, 68));
-    RegisterNewItem(typeof(TemplateItem_CircleOrange), "Orange Ball", TemplateEntityCategories.TestBed_CirclularItems, new Rectangle(68 * 2, 0, 68, 68));
-    RegisterNewItem(typeof(TemplateItem_CirclePurple), "Orange Ball", TemplateEntityCategories.TestBed_CirclularItems, new Rectangle(68 * 3, 0, 68, 68));
-}
-```
-
-Press 'Start' in Visual Studio will start-up Chaotic Workshop with your mod. You should see something similar to this in the Sandbox's Toolbox:
-
-![](https://i.imgur.com/Dg3MreS.png)
