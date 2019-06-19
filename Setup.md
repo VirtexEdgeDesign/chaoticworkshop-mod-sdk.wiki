@@ -37,7 +37,7 @@ Now you want to fill in the following information:
 ![](https://i.imgur.com/ydB0CRn.png)
 
 ## Start Action
-Make sure the `Start Action` is set to `Start external program:` and point it towards the exe of `The Chaotic Workshop`. Chances are it's located at
+Make sure the **Start Action** is set to _Start external program:_ and point it towards the exe of `The Chaotic Workshop`. Chances are it's located at
 
 `C:\Program Files (x86)\Steam\steamapps\common\The Chaotic Workshop`
 
