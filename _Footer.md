@@ -1,1 +1,1 @@
-Chaotic Workshop Mod Kit Wiki | [Chaotic Workshop](http://thechaoticworkshop.com/) | [Virtex Edge Design](http://virtexedgedesign.com/) 
+Chaotic Workshop Mod Kit Wiki      |      [Chaotic Workshop](http://thechaoticworkshop.com/)      |      [Virtex Edge Design](http://virtexedgedesign.com/) 
