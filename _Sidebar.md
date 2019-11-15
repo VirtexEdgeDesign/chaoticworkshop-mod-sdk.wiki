@@ -5,5 +5,6 @@
 #### Creating your Mod
 * [[Loading Content]]
 * [Registering Sandbox Items](https://github.com/VirtexEdgeDesign/chaoticworkshop-modkit/wiki/Registering-New-Sandbox-Items)
-#### Uploading & Sharing
+#### Testing & Uploading
+* [[Testing & Debugging]]
 * [[Uploading your Mod]]
